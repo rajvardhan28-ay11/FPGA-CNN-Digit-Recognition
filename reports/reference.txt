@@ -1,0 +1,15 @@
+Frame  0 label=0 reference=0 streaming=PASS
+Frame  1 label=1 reference=6 streaming=PASS
+Frame  2 label=2 reference=2 streaming=PASS
+Frame  3 label=3 reference=3 streaming=PASS
+Frame  4 label=4 reference=4 streaming=PASS
+Frame  5 label=5 reference=5 streaming=PASS
+Frame  6 label=6 reference=6 streaming=PASS
+Frame  7 label=7 reference=7 streaming=PASS
+Frame  8 label=8 reference=8 streaming=PASS
+Frame  9 label=9 reference=9 streaming=PASS
+Frame 10 label=pattern reference=4 streaming=PASS
+Frame 11 label=pattern reference=4 streaming=PASS
+Frame 12 label=pattern reference=4 streaming=PASS
+Frame 13 label=pattern reference=4 streaming=PASS
+PASS: integer models agree at every layer on 14 frames

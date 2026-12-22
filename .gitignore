@@ -1,0 +1,11 @@
+build/
+work/
+__pycache__/
+.venv/
+*.bak
+*.wlf
+*.vcd
+*.mpf
+*.mti
+transcript
+*.pyc

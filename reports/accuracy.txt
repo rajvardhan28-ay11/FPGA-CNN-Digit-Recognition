@@ -1,0 +1,16 @@
+UCI / scikit-learn digits, stratified split, seed 42
+Train 1437, holdout 360
+Float 350/360 (97.22%)
+Integer 349/360 (96.94%)
+Float and integer predictions agree on 359/360
+Integer confusion matrix (true rows, predicted columns)
+[[35  0  0  0  1  0  0  0  0  0]
+ [ 0 33  0  1  1  0  1  0  0  0]
+ [ 0  0 35  0  0  0  0  0  0  0]
+ [ 0  0  0 36  0  1  0  0  0  0]
+ [ 0  0  0  0 36  0  0  0  0  0]
+ [ 0  0  0  0  0 37  0  0  0  0]
+ [ 0  0  0  0  0  0 35  0  1  0]
+ [ 0  0  0  0  0  0  0 36  0  0]
+ [ 0  3  0  0  0  0  0  1 31  0]
+ [ 0  0  0  0  0  0  0  0  1 35]]

@@ -1,0 +1,5 @@
+read_verilog rtl/*.v
+hierarchy -check -top cnn_top
+synth -top cnn_top
+check -assert
+stat
